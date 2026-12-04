@@ -2,7 +2,7 @@
 
 # ⚡ AI Gateway Control Plane on MongoDB 🍃
 
-### A fully simulated Streamlit experience for AI operations, observability, governance, and cost
+### Fully simulated Streamlit experience for AI operations, observability, governance, and cost
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
